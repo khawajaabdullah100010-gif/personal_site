@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Security Headers (CSP) -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self';" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <!-- SEO -->
+  <title>Elévate Studio — Where Premium Brands Are Born</title>
+  <meta name="description" content="We build high-converting digital experiences for founders who refuse to blend in. Strategy, design, and growth — all under one roof." />
+  <meta name="keywords" content="premium branding, digital strategy, MERN development, UI/UX design, high converting websites" />
+  <meta name="author" content="Elévate Studio" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Elévate Studio — Where Premium Brands Are Born" />
+  <meta property="og:description" content="We build high-converting digital experiences for founders who refuse to blend in." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://elevatestudio.com" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="src/assets/css/tokens.css" />
+  <link rel="stylesheet" href="src/assets/css/base.css" />
+  <link rel="stylesheet" href="src/assets/css/components.css" />
+  <link rel="stylesheet" href="src/assets/css/animations.css" />
+</head>
+<body>
+
+  <!-- Frame-busting security script -->
+  <script>
+    if (window.top !== window.self) { window.top.location = window.self.location; }
+  </script>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  NAVIGATION                                 -->
+  <!-- ═══════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main Navigation">
+    <div class="nav__container">
+      <a href="#" class="nav__logo" id="nav-logo" aria-label="Elévate Studio Home">
+        <span class="nav__logo-mark">É</span>
+        <span class="nav__logo-text">Elévate Studio</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu" role="list">
+        <li><a href="#about" class="nav__link" id="nav-about">About</a></li>
+        <li><a href="#services" class="nav__link" id="nav-services">Services</a></li>
+        <li><a href="#packages" class="nav__link" id="nav-packages">Packages</a></li>
+        <li><a href="#faq" class="nav__link" id="nav-faq">FAQ</a></li>
+        <li>
+          <a href="#contact" class="nav__cta btn btn--primary" id="nav-cta">
+            Start a Project
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SECTION 1: HOOK — HERO                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero" aria-labelledby="hero-headline">
+      <div class="hero__background" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+      </div>
+
+      <div class="hero__container">
+        <div class="hero__badge" id="hero-badge">
+          <span class="hero__badge-dot"></span>
+          <span>Now accepting Q3 2026 clients</span>
+        </div>
+
+        <h1 class="hero__headline" id="hero-headline">
+          Your Brand Is Either<br />
+          <em class="hero__headline-accent">Unforgettable</em> or<br />
+          <span class="hero__headline-cross" id="hero-cross-text">Invisible</span>
+        </h1>
+
+        <p class="hero__subheadline" id="hero-subheadline">
+          We engineer premium digital experiences that command attention, build trust, and convert strangers into loyal clients — without looking like everyone else.
+        </p>
+
+        <div class="hero__social-proof" id="hero-social-proof">
+          <div class="hero__stat" id="stat-1">
+            <span class="hero__stat-number" data-target="127">0</span>
+            <span class="hero__stat-label">Brands Built</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat" id="stat-2">
+            <span class="hero__stat-number" data-target="94">0</span><span class="hero__stat-suffix">%</span>
+            <span class="hero__stat-label">Client Retention</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat" id="stat-3">
+            <span class="hero__stat-number" data-target="3">0</span><span class="hero__stat-suffix">x</span>
+            <span class="hero__stat-label">Avg Revenue Lift</span>
+          </div>
+        </div>
+
+        <div class="hero__actions" id="hero-actions">
+          <a href="#contact" class="btn btn--primary btn--lg" id="hero-cta-primary">
+            <span>Get Your Free Audit</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#services" class="btn btn--ghost" id="hero-cta-secondary">See Our Work</a>
+        </div>
+
+        <div class="hero__trust" id="hero-trust" aria-label="Trusted by leading brands">
+          <p class="hero__trust-label">Trusted by founders at</p>
+          <div class="hero__trust-logos">
+            <span class="hero__trust-logo">Nexus Co.</span>
+            <span class="hero__trust-logo">Vault Labs</span>
+            <span class="hero__trust-logo">Meridian</span>
+            <span class="hero__trust-logo">Aurum</span>
+            <span class="hero__trust-logo">Crestline</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SECTION 2: MEAT — PROBLEM                 -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="problem" id="about" aria-labelledby="problem-headline">
+      <div class="container">
+        <div class="section-header" id="problem-header">
+          <span class="section-tag">The Problem</span>
+          <h2 class="section-headline" id="problem-headline">
+            Most Businesses Are Leaving<br />
+            <em>Millions on the Table</em>
+          </h2>
+          <p class="section-subtext">
+            A mediocre digital presence doesn't just fail to attract clients — it actively repels them. Here's what's killing your growth.
+          </p>
+        </div>
+
+        <div class="problem__grid" id="problem-grid">
+          <div class="problem__card" id="problem-1">
+            <div class="problem__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M12 8v4M12 16h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="problem__card-title">Generic Templates</h3>
+            <p class="problem__card-text">You look exactly like your competitors. There's no reason for anyone to choose you over the next option.</p>
+          </div>
+
+          <div class="problem__card" id="problem-2">
+            <div class="problem__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="problem__card-title">Zero Conversion Strategy</h3>
+            <p class="problem__card-text">Traffic without a conversion architecture is just noise. Your visitors leave without ever becoming clients.</p>
+          </div>
+
+          <div class="problem__card" id="problem-3">
+            <div class="problem__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="problem__card-title">Trust Deficit</h3>
+            <p class="problem__card-text">Premium clients judge you in 3 seconds. If your brand doesn't scream credibility, they scroll right past you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SECTION 3: MEAT — SERVICES                -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="services" id="services" aria-labelledby="services-headline">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">The Solution</span>
+          <h2 class="section-headline" id="services-headline">
+            Everything You Need to<br />
+            <em>Dominate Your Market</em>
+          </h2>
+        </div>
+
+        <div class="services__grid" id="services-grid">
+          <article class="service-card" id="service-brand">
+            <div class="service-card__number" aria-hidden="true">01</div>
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Premium Brand Identity</h3>
+              <p class="service-card__text">Visual systems that position you as the undisputed authority in your space. Logo, typography, color, motion — all cohesive.</p>
+              <ul class="service-card__list" role="list">
+                <li>Logo system & variants</li>
+                <li>Brand guidelines (50+ pages)</li>
+                <li>Motion identity</li>
+                <li>Asset library</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card service-card--featured" id="service-web">
+            <div class="service-card__badge">Most Popular</div>
+            <div class="service-card__number" aria-hidden="true">02</div>
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">High-Converting Web App</h3>
+              <p class="service-card__text">MERN-stack applications built to convert. Every pixel is intentional. Every interaction is engineered for results.</p>
+              <ul class="service-card__list" role="list">
+                <li>Custom MERN development</li>
+                <li>CRO-optimized architecture</li>
+                <li>Performance (99+ Lighthouse)</li>
+                <li>Full SEO implementation</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card" id="service-growth">
+            <div class="service-card__number" aria-hidden="true">03</div>
+            <div class="service-card__content">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <polyline points="16 7 22 7 22 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Growth Architecture</h3>
+              <p class="service-card__text">Systems that scale. Funnels, automations, and analytics that turn your brand into a revenue engine that runs 24/7.</p>
+              <ul class="service-card__list" role="list">
+                <li>Conversion funnel design</li>
+                <li>Email automation flows</li>
+                <li>Analytics & A/B testing</li>
+                <li>Monthly performance reports</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SECTION 4: MEAT — PACKAGES / PRICING      -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="packages" id="packages" aria-labelledby="packages-headline">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Investment</span>
+          <h2 class="section-headline" id="packages-headline">
+            Choose Your<br />
+            <em>Growth Path</em>
+          </h2>
+          <p class="section-subtext">
+            Transparent pricing. No surprises. No retainer traps.
+          </p>
+        </div>
+
+        <div class="packages__grid" id="packages-grid">
+          <!-- Populated by PackageModel + MeatView.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SECTION 6: MEAT — FAQ                     -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="faq" id="faq" aria-labelledby="faq-headline">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-headline" id="faq-headline">
+            Questions Worth<br />
+            <em>Answering</em>
+          </h2>
+        </div>
+
+        <div class="faq__list" id="faq-list" role="list">
+          <!-- Populated by MeatView.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SECTION 7: CTA — CONTACT / CLOSE          -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="cta-section" id="contact" aria-labelledby="cta-headline">
+      <div class="cta-section__background" aria-hidden="true">
+        <div class="cta-section__glow"></div>
+      </div>
+      <div class="container">
+        <div class="cta-section__inner">
+          <div class="cta-section__copy" id="cta-copy">
+            <span class="section-tag">Final Step</span>
+            <h2 class="cta-section__headline" id="cta-headline">
+              Ready to Build<br />
+              Something <em>Extraordinary?</em>
+            </h2>
+            <p class="cta-section__subtext">
+              We take on a maximum of <strong>4 projects per quarter</strong>. If you're reading this, there's still a spot. Don't let someone else take it.
+            </p>
+            <ul class="cta-section__guarantees" role="list">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Free 60-min strategy audit
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Results guaranteed or money back
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Dedicated team, not an agency mill
+              </li>
+            </ul>
+          </div>
+
+          <div class="cta-section__form-wrap" id="cta-form-wrap">
+            <form class="contact-form" id="contact-form" novalidate aria-label="Project inquiry form">
+              <div class="contact-form__header">
+                <h3 class="contact-form__title">Start Your Project</h3>
+                <p class="contact-form__subtitle">Get a response within 24 hours</p>
+              </div>
+
+              <div class="form-group" id="form-group-name">
+                <label for="input-name" class="form-label">Full Name <span class="form-required" aria-label="required">*</span></label>
+                <input
+                  type="text"
+                  id="input-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  maxlength="100"
+                  aria-required="true"
+                  aria-describedby="error-name"
+                />
+                <span class="form-error" id="error-name" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group" id="form-group-email">
+                <label for="input-email" class="form-label">Email Address <span class="form-required" aria-label="required">*</span></label>
+                <input
+                  type="email"
+                  id="input-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  maxlength="254"
+                  aria-required="true"
+                  aria-describedby="error-email"
+                />
+                <span class="form-error" id="error-email" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group" id="form-group-phone">
+                <label for="input-phone" class="form-label">Phone Number</label>
+                <input
+                  type="tel"
+                  id="input-phone"
+                  name="phone"
+                  class="form-input"
+                  placeholder="+1 (555) 000-0000"
+                  autocomplete="tel"
+                  maxlength="20"
+                  aria-describedby="error-phone"
+                />
+                <span class="form-error" id="error-phone" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group" id="form-group-budget">
+                <label for="input-budget" class="form-label">Budget Range <span class="form-required" aria-label="required">*</span></label>
+                <div class="form-select-wrap">
+                  <select
+                    id="input-budget"
+                    name="budget"
+                    class="form-select"
+                    aria-required="true"
+                    aria-describedby="error-budget"
+                  >
+                    <option value="" disabled selected>Select your budget</option>
+                    <option value="5k-10k">$5,000 – $10,000</option>
+                    <option value="10k-25k">$10,000 – $25,000</option>
+                    <option value="25k-50k">$25,000 – $50,000</option>
+                    <option value="50k+">$50,000+</option>
+                  </select>
+                  <svg class="form-select-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <span class="form-error" id="error-budget" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group" id="form-group-message">
+                <label for="input-message" class="form-label">Tell Us About Your Project <span class="form-required" aria-label="required">*</span></label>
+                <textarea
+                  id="input-message"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="What are you building? What's your goal?"
+                  rows="4"
+                  maxlength="2000"
+                  aria-required="true"
+                  aria-describedby="error-message char-count-message"
+                ></textarea>
+                <div class="form-char-count" id="char-count-message" aria-live="polite">
+                  <span id="char-current">0</span>/2000
+                </div>
+                <span class="form-error" id="error-message" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Honeypot field — hidden from real users, traps bots -->
+              <div class="form-honeypot" aria-hidden="true">
+                <label for="input-website">Website (leave blank)</label>
+                <input type="text" id="input-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full btn--lg" id="form-submit-btn">
+                <span id="btn-text">Claim My Free Audit</span>
+                <span class="btn-spinner" id="btn-spinner" aria-hidden="true"></span>
+              </button>
+
+              <p class="contact-form__disclaimer">
+                No spam. No hard sell. Just an honest conversation about your goals.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  FOOTER                                     -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="footer__container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo" aria-label="Elévate Studio">
+            <span class="nav__logo-mark">É</span>
+            <span class="nav__logo-text">Elévate Studio</span>
+          </a>
+          <p class="footer__tagline">Where premium brands are born.</p>
+          <div class="footer__social" aria-label="Social media links">
+            <a href="#" class="footer__social-link" id="social-twitter" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" id="social-linkedin" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" id="social-instagram" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-title">Services</h4>
+            <ul role="list">
+              <li><a href="#services" class="footer__nav-link">Brand Identity</a></li>
+              <li><a href="#services" class="footer__nav-link">Web Development</a></li>
+              <li><a href="#services" class="footer__nav-link">Growth Systems</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-title">Company</h4>
+            <ul role="list">
+              <li><a href="#about" class="footer__nav-link">About</a></li>
+              <li><a href="#packages" class="footer__nav-link">Packages</a></li>
+              <li><a href="#faq" class="footer__nav-link">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-col">
+            <h4 class="footer__nav-title">Legal</h4>
+            <ul role="list">
+              <li><a href="#" class="footer__nav-link" id="link-privacy">Privacy Policy</a></li>
+              <li><a href="#" class="footer__nav-link" id="link-terms">Terms of Service</a></li>
+              <li><a href="#" class="footer__nav-link" id="link-cookies">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; <span id="footer-year"></span> Elévate Studio. All rights reserved.</p>
+        <p class="footer__craft">Crafted with intention. Built to convert.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success Modal -->
+  <div class="modal" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__overlay" id="modal-overlay"></div>
+    <div class="modal__content">
+      <div class="modal__icon" aria-hidden="true">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h3 class="modal__title" id="modal-title">You're In.</h3>
+      <p class="modal__text">We've received your inquiry. Expect a personalized response within 24 hours. Extraordinary things are coming.</p>
+      <button class="btn btn--primary" id="modal-close-btn">Close</button>
+    </div>
+  </div>
+
+  <!-- Scripts (MVC Architecture) -->
+  <script src="src/models/FormModel.js" type="module"></script>
+  <script src="src/models/PackageModel.js" type="module"></script>
+  <script src="src/utils/Sanitizer.js" type="module"></script>
+  <script src="src/utils/Validator.js" type="module"></script>
+  <script src="src/utils/ApiService.js" type="module"></script>
+  <script src="src/views/HeroView.js" type="module"></script>
+  <script src="src/views/MeatView.js" type="module"></script>
+  <script src="src/views/CTAView.js" type="module"></script>
+  <script src="src/views/FormView.js" type="module"></script>
+  <script src="src/controllers/AnimationController.js" type="module"></script>
+  <script src="src/controllers/NavigationController.js" type="module"></script>
+  <script src="src/controllers/FormController.js" type="module"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
